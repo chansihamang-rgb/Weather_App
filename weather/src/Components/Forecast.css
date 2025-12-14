@@ -1,0 +1,8 @@
+.forecast-container{padding:1rem}
+.forecast-title{font-size:1.1rem;margin-bottom:.5rem}
+.forecast-grid{display:flex;gap:.5rem;flex-wrap:wrap}
+.forecast-card{background:#f5f5f5;padding:.6rem;border-radius:6px;min-width:100px;text-align:center}
+.forecast-day{font-weight:600}
+.forecast-temp{margin-top:.25rem}
+.forecast-icon{width:48px;height:48px}
+.forecast-condition{font-size:.85rem;color:#555;margin-top:.25rem}
